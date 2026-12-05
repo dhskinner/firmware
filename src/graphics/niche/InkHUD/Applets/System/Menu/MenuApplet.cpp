@@ -824,7 +824,7 @@ void InkHUD::MenuApplet::execute(MenuItem item)
         if (ch.settings.module_settings.position_precision > 0)
             ch.settings.module_settings.position_precision = 0;
         else
-            ch.settings.module_settings.position_precision = 13; // default
+            ch.settings.module_settings.position_precision = 32; // default
 
         nodeDB->saveToDisk(SEGMENT_CHANNELS);
         service->reloadConfig(SEGMENT_CHANNELS);

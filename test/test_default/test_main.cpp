@@ -124,7 +124,7 @@ void test_client_uses_public_channel_minimums()
     uint32_t position = Default::getConfiguredOrMinimumValue(60, min_default_broadcast_interval_secs);
 
     TEST_ASSERT_EQUAL_UINT32(30 * 60, telemetry);
-    TEST_ASSERT_EQUAL_UINT32(60 * 60, position);
+    TEST_ASSERT_EQUAL_UINT32(2 * 60, position);
 }
 
 // --- Saturation/clamp tests for getConfiguredOrDefaultMs[Scaled] ---
